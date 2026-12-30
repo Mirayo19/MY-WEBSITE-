@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mirayo portfolio</title>
-<meta name="claude:search" content="One-page personal portfolio website design for Mirayo, a content creator, moderator and web developer. Visitors read about the work, browse projects and find contact details. Brown, caramel and sky blue, with a moving illustrated desk at the top and buttons that switch between the three roles. A short game lets visitors moderate a pretend chat, and a message builder writes an enquiry to copy.">
+<meta name="claude:search" content="One-page personal portfolio website design for Mirayo, a content creator, moderator and web developer. Visitors read about the work, browse projects and find contact details. Brown, caramel and sky blue, with animated lettering, a moving illustrated desk at the top and buttons that switch between the three roles. A short game lets visitors moderate a pretend chat, and a message builder writes an enquiry to copy.">
 <meta name="description" content="Mirayo is a content creator, moderator and web developer. See projects, try the chat game and get in touch.">
 <meta property="og:title" content="Mirayo: content creator, moderator and web developer"><meta property="og:type" content="website">
 <link rel="canonical" href="https://mirayo-portfolio.vercel.app/"><meta property="og:url" content="https://mirayo-portfolio.vercel.app/"><meta property="og:description" content="See my projects, try the chat game and get in touch.">
@@ -27,7 +27,7 @@ nav{display:flex;gap:28px}nav a{text-decoration:none;font-weight:500;padding:10p
 #menu{display:none;font:700 16px Figtree,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--milk);color:var(--esp)}
 .hero{background:var(--car);padding-top:clamp(28px,4vw,52px);overflow:hidden}
 .hero .in{padding:0 max(5vw,18px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 48px;align-items:end;max-width:1376px}
-h1{font-size:clamp(76px,14.5vw,196px);font-weight:900;line-height:.86!important;letter-spacing:-.03em}
+h1{font-size:clamp(76px,13.8vw,184px);font-weight:900;line-height:.86!important;letter-spacing:-.03em}
 .hero b{display:block;font:700 clamp(21px,2.2vw,27px)/1.25 Gabarito,sans-serif;margin-bottom:8px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:24px;font-weight:700;text-decoration:none;background:var(--esp);color:var(--milk)}
@@ -101,26 +101,46 @@ h3{font-size:25px}
 .ways div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:14px 0;border-bottom:2px solid var(--esp)}
 .ways dt{color:inherit;font-size:17px}
 footer{color:var(--milk);padding:26px max(5vw,18px)}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+#bar{position:absolute;left:0;bottom:0;width:100%;height:4px;background:var(--sky);transform:scaleX(0);transform-origin:0 0}
+h1{white-space:nowrap}h1 span:nth-child(4){margin-left:-.02em}h1 span:nth-child(5){margin-left:-.085em}h1 span:nth-child(6){margin-left:-.05em}
+h1 span{display:inline-block;animation:drop .8s cubic-bezier(.2,1.5,.4,1) calc(var(--i)*.08s) both,wave 5s ease-in-out calc(1.6s + var(--i)*.14s) infinite}
+@keyframes drop{from{transform:translateY(-1.1em) rotate(-9deg);opacity:0}}
+@keyframes wave{0%,24%,100%{transform:none}12%{transform:translateY(-.09em)}}
+.sun{transform-box:fill-box;transform-origin:50% 60%;animation:sun 8s ease-in-out infinite}@keyframes sun{50%{transform:scale(1.05)}}
+.leaf{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite}@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+.beat{transform-box:fill-box;transform-origin:50% 50%;animation:beat 1.8s ease-in-out infinite}@keyframes beat{50%{transform:scale(1.22)}}
+.glow{transform-box:fill-box;transform-origin:50% 50%;opacity:0;animation:glow 3s ease-out infinite}@keyframes glow{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(1.25)}}
+.tick{background:var(--sky);overflow:hidden;font:700 clamp(20px,2.4vw,28px)/1 Gabarito,sans-serif}
+#tick{display:flex;width:max-content;animation:slide 32s linear infinite}#tick span{padding:18px 22px;white-space:nowrap}#tick span:nth-child(even){color:#85502f;padding-inline:0}@keyframes slide{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(46px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.9,.3,1);transition-delay:calc(var(--d,0)*.09s)}.rv.see{opacity:1;transform:none}
+li.rv{transform:scale(.6);transition-duration:.35s}
+.shots img{animation:float 6s ease-in-out infinite}.shots img+img{animation-delay:-3s}@keyframes float{50%{transform:translateY(-12px)}}
+article{transition:opacity .7s,transform .8s cubic-bezier(.2,.9,.3,1),translate .25s}article>img{transition:scale .5s}
+@media(hover:hover){article:hover{translate:0 -8px}article:hover>img{scale:1.06}}
+.btn,.chat button,.need button,.go{transition:translate .15s,background .2s}.btn:hover{translate:0 -3px}.btn:active,.chat button:active,.need button:active,.go:active{translate:0 2px}
+.msg{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}.why{animation:pop .35s ease-out}@keyframes pop{from{transform:translateY(18px) scale(.94);opacity:0}}
+#still{font:500 16px Figtree,sans-serif;color:inherit;background:none;border:0;padding:0;min-height:44px;text-decoration:underline;cursor:pointer;margin-left:auto}footer .in{align-items:center;gap:8px 24px!important}
+.still *{animation:none!important;transition:none!important}.still .rv{opacity:1;transform:none}
 @media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.shots{height:400px;padding:28px max(24px,9vw) 0}.grid{grid-template-columns:minmax(0,1fr)}article{flex-direction:row}article>svg,article>img{width:40%;flex:none;align-self:stretch;height:auto;aspect-ratio:auto}article div{flex:1}.hero .in,.contact .in,.game .in{grid-template-columns:minmax(0,1fr)}h1{font-size:min(24.5vw,190px)}}
 @media(max-width:620px){.shots{height:236px;gap:12px;padding:22px 18px 0}.shots img{border-width:5px;border-radius:18px}.shots img+img{margin-top:28px}.say{min-height:140px}.two{grid-template-columns:minmax(0,1fr)}.desk{height:64vw}#menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:12px}nav.open{display:flex}
 .about .in,.role{grid-template-columns:minmax(0,1fr)}.photo{width:min(230px,70vw)}dl{grid-template-columns:minmax(0,1fr);gap:12px}article{flex-direction:column}article>svg,article>img{width:100%;aspect-ratio:16/10}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bub,#code rect{animation:none}.obj{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}#still{display:none}}
 </style></head><body>
-<header><div class="in"><a class="brand" href="#top">Mirayo</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<header><i id="bar"></i><div class="in"><a class="brand" href="#top">Mirayo</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav"><a href="#about">About</a><a href="#skills">What I do</a><a href="#game">Chat game</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
-<section class="hero"><div class="in"><h1>MIRAYO</h1><div><div class="pick" id="pick" role="group" aria-label="Choose a role"><button aria-pressed="false">Creator</button><button aria-pressed="false">Moderator</button><button aria-pressed="false">Developer</button></div><div class="say" aria-live="polite"><b id="ht">Content creator, moderator and web developer</b><p id="hp">I make the content, look after the community and build the website they all come back to.</p></div><div class="btns"><a class="btn" id="hb" href="#work">View projects</a><a class="btn alt" href="#contact">Get in touch</a></div></div></div>
+<section class="hero"><div class="in"><h1 aria-label="Mirayo"><span aria-hidden="true" style="--i:0">M</span><span aria-hidden="true" style="--i:1">I</span><span aria-hidden="true" style="--i:2">R</span><span aria-hidden="true" style="--i:3">A</span><span aria-hidden="true" style="--i:4">Y</span><span aria-hidden="true" style="--i:5">O</span></h1><div><div class="pick" id="pick" role="group" aria-label="Choose a role"><button aria-pressed="false">Creator</button><button aria-pressed="false">Moderator</button><button aria-pressed="false">Developer</button></div><div class="say" aria-live="polite"><b id="ht">Content creator, moderator and web developer</b><p id="hp">I make the content, look after the community and build the website they all come back to.</p></div><div class="btns"><a class="btn" id="hb" href="#work">View projects</a><a class="btn alt" href="#contact">Get in touch</a></div></div></div>
 <svg class="desk" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A desk with a phone in a ring light, a laptop showing code, and a coffee mug with chat bubbles rising from it like steam">
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3cd9d"/><stop offset="1" stop-color="#e2ae78"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5edfc"/><stop offset="1" stop-color="#8cc3e8"/></linearGradient></defs>
-<circle cx="600" cy="400" r="370" fill="url(#g)"/>
+<circle class="sun" cx="600" cy="400" r="370" fill="url(#g)"/>
 <path d="M-600 432H1800V530H-600z" fill="#2e1810"/><path d="M-600 432H1800v12H-600z" fill="#6d412b"/>
 <!-- plant -->
-<g fill="#7b4a2e"><path d="M135 350C60 320 40 240 62 190c50 30 82 90 73 160z"/><path d="M138 350c-22-90 0-170 42-210 28 70 14 150-42 210z" fill="#915a38"/><path d="M140 352c20-70 70-110 118-112 0 60-50 105-118 112z"/></g>
+<g class="leaf" fill="#7b4a2e"><path d="M135 350C60 320 40 240 62 190c50 30 82 90 73 160z"/><path d="M138 350c-22-90 0-170 42-210 28 70 14 150-42 210z" fill="#915a38"/><path d="M140 352c20-70 70-110 118-112 0 60-50 105-118 112z"/></g>
 <path d="M88 344h102l-14 88h-74z" fill="#f7e6d0"/><path d="M150 344h40l-14 88h-34z" fill="#dfc3a1"/>
 <g class="obj">
 <ellipse cx="325" cy="438" rx="78" ry="7" fill="#1d0f0a"/><path d="M319 300h12v130h-12z" fill="#2e1810"/><path d="M270 434l50-32h10l50 32z" fill="#2e1810"/>
-<circle cx="325" cy="205" r="104" fill="none" stroke="#2e1810" stroke-width="30"/><circle cx="325" cy="205" r="104" fill="none" stroke="#fff8ec" stroke-width="20"/>
-<rect x="283" y="126" width="84" height="158" rx="14" fill="#2e1810"/><rect x="290" y="134" width="70" height="142" rx="8" fill="url(#s)"/><path d="M290 236q35-26 70 0v32a8 8 0 0 1-8 8h-54a8 8 0 0 1-8-8z" fill="#915a38"/><circle cx="325" cy="196" r="20" fill="#fff8ec"/><path d="M319 185l17 11-17 11z" fill="#2e1810"/>
+<circle class="glow" cx="325" cy="205" r="104" fill="none" stroke="#fff8ec" stroke-width="34"/><circle cx="325" cy="205" r="104" fill="none" stroke="#2e1810" stroke-width="30"/><circle cx="325" cy="205" r="104" fill="none" stroke="#fff8ec" stroke-width="20"/>
+<rect x="283" y="126" width="84" height="158" rx="14" fill="#2e1810"/><rect x="290" y="134" width="70" height="142" rx="8" fill="url(#s)"/><path d="M290 236q35-26 70 0v32a8 8 0 0 1-8 8h-54a8 8 0 0 1-8-8z" fill="#915a38"/><g class="beat"><circle cx="325" cy="196" r="20" fill="#fff8ec"/><path d="M319 185l17 11-17 11z" fill="#2e1810"/></g>
 </g><g class="obj">
 <ellipse cx="605" cy="440" rx="235" ry="8" fill="#1d0f0a"/><rect x="452" y="178" width="306" height="236" rx="16" fill="#2e1810"/><rect x="464" y="190" width="282" height="206" rx="7" fill="#472719"/>
 <path d="M464 197a7 7 0 0 1 7-7h268a7 7 0 0 1 7 7v17H464z" fill="#6d412b"/><g fill="#f7e6d0"><circle cx="479" cy="202" r="4"/><circle cx="493" cy="202" r="4"/><circle cx="507" cy="202" r="4"/></g>
@@ -134,6 +154,7 @@ footer{color:var(--milk);padding:26px max(5vw,18px)}footer .in{display:flex;flex
 </g></g>
 <path d="M1000 396h170v36h-170z" fill="#f7e6d0"/><path d="M1000 420h170v12h-170z" fill="#dfc3a1"/><path d="M1016 362h146v34h-146z" fill="#7b4a2e"/><path d="M1034 362h14v34h-14z" fill="#d69d66"/><path d="M1006 332h140v30h-140z" fill="#b4dcf6"/><path d="M1006 352h140v10h-140z" fill="#8cc3e8"/>
 </svg></section>
+<div class="tick" aria-hidden="true"><div id="tick"></div></div>
 <section class="about band" id="about"><div class="in"><img class="photo" src="img/photo.jpg" alt="Mirayo looking over one shoulder" width="900" height="900"><div><h2>About me</h2><p>I started out managing and moderating alpha communities. What began as keeping chats in order became a real interest, so I sharpened my skills and moved on to moderating projects and the communities around them.</p><p>Creating content has always come naturally to me. I care about authenticity, so I make things that sound like a real person, because that's what people trust.</p><p>Web development was the next step. Communities and content both need a home, and I wanted to be able to build that home myself. Now I can help a project find its voice, look after its people and give it a website worth visiting.</p>
 <dl><div><dt>Location</dt><dd>Africa, working worldwide</dd></div><div><dt>Experience</dt><dd>4 years</dd></div><div><dt>Platforms</dt><dd>X, LinkedIn, Discord, TikTok and Telegram</dd></div></dl></div></div></section>
 <section class="skills band" id="skills"><div class="in"><h2>What I do</h2><div id="roles"></div></div></section>
@@ -144,7 +165,7 @@ footer{color:var(--milk);padding:26px max(5vw,18px)}footer .in{display:flex;flex
 <section class="contact band" id="contact"><div class="in"><div><h2>Have something in mind?</h2><p>Choose what you need and this will write the first message for you. Copy it and send it wherever suits you.</p><dl class="ways"><div><dt>X</dt><dd><a href="https://x.com/mirayokrypt" target="_blank" rel="noopener">@mirayokrypt</a></dd></div><div><dt>Telegram</dt><dd><a href="https://t.me/mirayo19" target="_blank" rel="noopener">@mirayo19</a></dd></div><div><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@mirayokrypt" target="_blank" rel="noopener">@mirayokrypt</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/abimbola-opeyemi-749671269" target="_blank" rel="noopener">View profile</a></dd></div><div><dt>Discord</dt><dd><button type="button" id="disc" aria-label="Copy Discord username mirayo_">mirayo_ (copy)</button></dd></div></dl></div><form class="make" id="make"><fieldset><legend>I need help with</legend><div class="need" id="need"><button type="button" aria-pressed="false">Content</button><button type="button" aria-pressed="false">Moderation</button><button type="button" aria-pressed="false">A website</button></div></fieldset>
 <div class="two"><div><label for="who">Your name</label><input id="who" autocomplete="name" maxlength="60"></div><div><label for="when">When</label><select id="when"><option value="">Not sure yet</option><option>As soon as possible</option><option>This month</option><option>Next month</option></select></div></div>
 <p id="out" aria-live="polite"></p><div class="btns"><button class="go" id="copy">Copy message</button><a id="mail" href="mailto:opeyemiabimbola23@gmail.com">opeyemiabimbola23@gmail.com</a></div></form></div></section>
-</main><footer><div class="in"><span>Mirayo</span><a href="#top">Back to top</a></div></footer>
+</main><footer><div class="in"><span>Mirayo</span><button id="still" type="button" aria-pressed="false">Pause motion</button><a href="#top">Back to top</a></div></footer>
 <script>{
 const $=i=>document.getElementById(i);
 const roles=[
@@ -202,6 +223,20 @@ $('who').oninput=e=>{st.w=e.target.value;form()};$('when').onchange=e=>{st.t=e.t
 $('make').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText($('out').textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('out'));$('copy').textContent='Selected, now copy it'}};
 const start=d=>{if(d&&Array.isArray(d.g))st=d;$('who').value=st.w;$('when').value=st.t;game();form()};
 start();window.claude?.hot?.snapshot?.(()=>st);window.claude?.hot?.ready?.(start);
+// moving strip
+const tk=['Threads','Discord','Landing pages','Storytelling','Telegram','Community platforms','Short videos','Support','Website design','Articles'].map(x=>`<span>${x}</span><span>●</span>`).join('');
+$('tick').innerHTML=tk.repeat(4);
+// sections rise in as they are reached; anything already on screen is left alone
+const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calm&&'IntersectionObserver'in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('see');io.unobserve(e.target)}}),{rootMargin:'0px 0px -7% 0px'});
+document.querySelectorAll('.about img,.about h2,.about p,.about dl>div,.skills h2,.role h3,.role p,.role li,.game .in>div,.work .top,.feat,article,.quote h2,blockquote,figcaption,.contact .in>*').forEach(e=>{
+if(e.getBoundingClientRect().top<innerHeight)return;e.style.setProperty('--d',e.matches('li,article,dl>div')?[...e.parentNode.children].indexOf(e):0);e.classList.add('rv');io.observe(e)})}
+const bar=()=>$('bar').style.transform=`scaleX(${Math.min(1,scrollY/Math.max(1,root.scrollHeight-innerHeight))})`;
+addEventListener('scroll',bar,{passive:true});addEventListener('resize',bar);bar();
+const pause=o=>{root.classList.toggle('still',o);$('still').textContent=o?'Play motion':'Pause motion';$('still').setAttribute('aria-pressed',o)};
+try{if(localStorage.getItem('still')==='1')pause(true)}catch{}
+$('still').onclick=()=>{const o=!root.classList.contains('still');pause(o);try{localStorage.setItem('still',o?'1':'0')}catch{}};
 const m=$('menu'),n=$('nav'),set=o=>{n.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'};
 m.onclick=()=>set(!n.classList.contains('open'));n.onclick=()=>set(false);
 }</script></body></html>
