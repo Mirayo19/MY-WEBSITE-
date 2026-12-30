@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mirayo portfolio</title>
-<meta name="claude:search" content="One-page personal portfolio website design for Mirayo, a content creator, moderator and web developer. Visitors read about the work, browse projects and find contact details. Shades of brown from milk to espresso, with animated lettering, a moving illustrated desk at the top and buttons that switch between the three roles. A short game lets visitors moderate a pretend chat, and a message builder writes an enquiry to copy.">
-<meta name="description" content="Mirayo is a content creator, moderator and web developer. See projects, try the chat game and get in touch.">
+<meta name="claude:search" content="One-page personal portfolio website design for Mirayo, a content creator, moderator and web developer. Visitors read about the work, browse projects and find contact details. Shades of brown from milk to espresso, with animated lettering, a moving illustrated desk at the top and buttons that switch between the three roles. A message builder writes an enquiry to copy.">
+<meta name="description" content="Mirayo is a content creator, moderator and web developer. See projects and get in touch.">
 <meta property="og:title" content="Mirayo: content creator, moderator and web developer"><meta property="og:type" content="website">
-<link rel="canonical" href="https://mirayo-portfolio.vercel.app/"><meta property="og:url" content="https://mirayo-portfolio.vercel.app/"><meta property="og:description" content="See my projects, try the chat game and get in touch.">
+<link rel="canonical" href="https://mirayo-portfolio.vercel.app/"><meta property="og:url" content="https://mirayo-portfolio.vercel.app/"><meta property="og:description" content="See my projects and get in touch.">
 <meta property="og:image" content="https://mirayo-portfolio.vercel.app/img/preview-brown.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Mirayo: content creator, moderator and web developer">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#2e1810">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232e1810'/%3E%3Cpath d='M7 24V8l9 10 9-10v16' fill='none' stroke='%23d69d66' stroke-width='4.5'/%3E%3C/svg%3E">
@@ -49,19 +49,7 @@ h1{font-size:clamp(76px,13.8vw,184px);font-weight:900;line-height:.86!important;
 .about p{font-size:19px;margin-top:18px}
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:36px 0 0;border-top:2px solid var(--cocoa);padding-top:20px}
 dt{color:var(--car);font-size:15px}dd{margin:0;font-weight:700}
-.game{background:var(--car)}
-.game .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px 64px;align-items:center}
-.game p{margin-top:16px}.score{font:900 clamp(56px,8vw,96px)/1 Gabarito,sans-serif!important}
-.chat{background:var(--esp);color:var(--milk);border-radius:28px;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:440px}.pin{border:2px solid var(--cocoa);border-radius:16px;padding:10px 16px;font-size:15px}.pin b{color:var(--tof)}
-.chat header{position:static;padding:0 4px 12px;border-bottom:2px solid var(--cocoa);display:flex;justify-content:space-between;font-weight:700}
-.old{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;font-size:15px;color:#dcbf9f;padding:0 4px}.old b{color:var(--tof)}
-.msg{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;margin-top:auto}
-.msg i{width:44px;height:44px;border-radius:50%;background:var(--tof);color:var(--esp);display:grid;place-items:center;font:900 21px Gabarito,sans-serif}
-.msg div{background:var(--milk);color:var(--esp);border-radius:6px 22px 22px 22px;padding:12px 18px;font-size:18px}.msg b{display:block;font-size:15px}
-.why{background:var(--cocoa);border-radius:18px;padding:14px 18px}.why p{margin:4px 0 0}
-.acts{display:flex;gap:8px}.acts button{flex:1}
-.chat button,.make button.go{min-height:48px;border:0;border-radius:24px;background:var(--tof);color:var(--esp);font:700 16px Figtree,sans-serif;cursor:pointer;padding:0 14px}
-.chat button:hover{background:var(--milk)}
+.make button.go{min-height:48px;border:0;border-radius:24px;font:700 16px Figtree,sans-serif;cursor:pointer}
 .make{background:var(--milk);border-radius:28px;padding:clamp(20px,3vw,32px);display:grid;gap:18px}
 .make fieldset{border:0;margin:0;padding:0}.make legend,.make label{font-weight:700;padding:0;margin-bottom:8px;display:block}
 .need{display:flex;flex-wrap:wrap;gap:8px}.need button{min-height:44px;padding:0 18px;border:2px solid var(--esp);border-radius:22px;background:none;color:var(--esp);font:700 16px Figtree,sans-serif;cursor:pointer}
@@ -117,17 +105,16 @@ li.rv{transform:scale(.6);transition-duration:.35s}
 .shots img{animation:float 6s ease-in-out infinite}.shots img+img{animation-delay:-3s}@keyframes float{50%{transform:translateY(-12px)}}
 article{transition:opacity .7s,transform .8s cubic-bezier(.2,.9,.3,1),translate .25s}article>img{transition:scale .5s}
 @media(hover:hover){article:hover{translate:0 -8px}article:hover>img{scale:1.06}}
-.btn,.chat button,.need button,.go{transition:translate .15s,background .2s}.btn:hover{translate:0 -3px}.btn:active,.chat button:active,.need button:active,.go:active{translate:0 2px}
-.msg{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}.why{animation:pop .35s ease-out}@keyframes pop{from{transform:translateY(18px) scale(.94);opacity:0}}
+.btn,.need button,.go{transition:translate .15s,background .2s}.btn:hover{translate:0 -3px}.btn:active,.need button:active,.go:active{translate:0 2px}
 #still{font:500 16px Figtree,sans-serif;color:inherit;background:none;border:0;padding:0;min-height:44px;text-decoration:underline;cursor:pointer;margin-left:auto}footer .in{align-items:center;gap:8px 24px!important}
 .still *{animation:none!important;transition:none!important}.still .rv{opacity:1;transform:none}
-@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.shots{height:400px;padding:28px max(24px,9vw) 0}.grid{grid-template-columns:minmax(0,1fr)}article{flex-direction:row}article>svg,article>img{width:40%;flex:none;align-self:stretch;height:auto;aspect-ratio:auto}article div{flex:1}.hero .in,.contact .in,.game .in{grid-template-columns:minmax(0,1fr)}h1{font-size:min(24.5vw,190px)}}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.shots{height:400px;padding:28px max(24px,9vw) 0}.grid{grid-template-columns:minmax(0,1fr)}article{flex-direction:row}article>svg,article>img{width:40%;flex:none;align-self:stretch;height:auto;aspect-ratio:auto}article div{flex:1}.hero .in,.contact .in{grid-template-columns:minmax(0,1fr)}h1{font-size:min(24.5vw,190px)}}
 @media(max-width:620px){.shots{height:236px;gap:12px;padding:22px 18px 0}.shots img{border-width:5px;border-radius:18px}.shots img+img{margin-top:28px}.say{min-height:140px}.two{grid-template-columns:minmax(0,1fr)}.desk{height:64vw}#menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:12px}nav.open{display:flex}
 .about .in,.role{grid-template-columns:minmax(0,1fr)}.photo{width:min(230px,70vw)}dl{grid-template-columns:minmax(0,1fr);gap:12px}article{flex-direction:column}article>svg,article>img{width:100%;aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}#still{display:none}}
 </style></head><body>
 <header><i id="bar"></i><div class="in"><a class="brand" href="#top">Mirayo</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav"><a href="#about">About</a><a href="#skills">What I do</a><a href="#game">Chat game</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<nav id="nav"><a href="#about">About</a><a href="#skills">What I do</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="in"><h1 aria-label="Mirayo"><span aria-hidden="true" style="--i:0">M</span><span aria-hidden="true" style="--i:1">I</span><span aria-hidden="true" style="--i:2">R</span><span aria-hidden="true" style="--i:3">A</span><span aria-hidden="true" style="--i:4">Y</span><span aria-hidden="true" style="--i:5">O</span></h1><div><div class="pick" id="pick" role="group" aria-label="Choose a role"><button aria-pressed="false">Creator</button><button aria-pressed="false">Moderator</button><button aria-pressed="false">Developer</button></div><div class="say" aria-live="polite"><b id="ht">Content creator, moderator and web developer</b><p id="hp">I make the content, look after the community and build the website they all come back to.</p></div><div class="btns"><a class="btn" id="hb" href="#work">View projects</a><a class="btn alt" href="#contact">Get in touch</a></div></div></div>
 <svg class="desk" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A desk with a phone in a ring light, a laptop showing code, and a coffee mug with chat bubbles rising from it like steam">
@@ -158,7 +145,6 @@ article{transition:opacity .7s,transform .8s cubic-bezier(.2,.9,.3,1),translate 
 <section class="about band" id="about"><div class="in"><img class="photo" src="img/photo.jpg" alt="Mirayo looking over one shoulder" width="900" height="900"><div><h2>About me</h2><p>I started out managing and moderating alpha communities. What began as keeping chats in order became a real interest, so I sharpened my skills and moved on to moderating projects and the communities around them.</p><p>Creating content has always come naturally to me. I care about authenticity, so I make things that sound like a real person, because that's what people trust.</p><p>Web development was the next step. Communities and content both need a home, and I wanted to be able to build that home myself. Now I can help a project find its voice, look after its people and give it a website worth visiting.</p>
 <dl><div><dt>Location</dt><dd>Africa, working worldwide</dd></div><div><dt>Experience</dt><dd>4 years</dd></div><div><dt>Platforms</dt><dd>X, LinkedIn, Discord, TikTok and Telegram</dd></div></dl></div></div></section>
 <section class="skills band" id="skills"><div class="in"><h2>What I do</h2><div id="roles"></div></div></section>
-<section class="game band" id="game"><div class="in"><div><h2>Try being a moderator</h2><p>This is a quick game with a pretend group chat. Read each of the five messages and choose Keep, Warn or Remove. Then see what I would do, and why.</p><p class="score" id="score" aria-hidden="true"></p><p id="sline" style="margin-top:4px"></p></div><div class="chat" id="chat" aria-live="polite"></div></div></section>
 <section class="work band" id="work"><div class="in"><div class="top"><h2>Projects</h2><p>A community platform I built, and three Web3 projects I have helped with content and moderation.</p></div><div class="feat" id="amongher"><div class="shots"><img src="img/amongher-home.jpg" alt="AmongHer home page: Learn from her. Share with her. Grow together."><img src="img/amongher-inbox.jpg" alt="AmongHer private inbox showing a message request"></div><div class="txt"><small>Designed and built by me</small><h3>AmongHer</h3><p>An anonymous-first space where women share real-life experience about health, work, money, motherhood and safety.</p><p>I took it from idea to live website, including the look, the sign-up flow and a private inbox where chats only start when someone accepts a request.</p><a class="btn" href="https://amongher-j976.vercel.app" target="_blank" rel="noopener">Visit AmongHer</a></div></div>
 <div class="grid" id="grid"></div></div></section>
 <section class="quote band" id="words"><div class="in"><h2>What people say</h2><figure><svg viewBox="0 0 60 44" aria-hidden="true"><path d="M0 44V24Q0 4 22 0v10q-9 3-9 12h11v22zM34 44V24Q34 4 56 0v10q-9 3-9 12h11v22z" fill="#5b3423"/></svg><blockquote>She was a dedicated and hard-working contributor who consistently showed up with a problem-solving mindset.</blockquote><figcaption>Head of Communications, DoubleZero</figcaption></figure></div></section>
@@ -188,30 +174,12 @@ $('code').innerHTML=[[0,60,90],[18,44,120],[36,96,50],[36,70,84],[36,120,30],[18
 document.querySelectorAll('#code rect').forEach((e,i)=>e.style.animationDelay=i*.28+'s');
 // role switcher: title, line, button text, button target
 const say=[['Content creator','I turn ideas into videos, threads and articles people want to finish. If a topic feels confusing, I find the simple way to tell it.','See my content','#coral'],
-['Moderator','I keep chats friendly, fair and active, so members want to stay. Think you could do it? Play the quick chat game below.','Try moderating','#game'],
+['Moderator','I keep chats friendly, fair and active, so members want to stay. I answer questions, stop scams and calm things down early.','See my work','#doublezero'],
 ['Web developer','I build fast, good-looking websites that work on every phone. Clear layout, quick loading and no sideways scrolling.','See AmongHer','#amongher']];
 const all=[$('ht').textContent,$('hp').textContent,'View projects','#work'],pb=[...$('pick').children],ob=[...document.querySelectorAll('.obj')],spot=[0,2,1];let cur=-1;
 pb.forEach((b,i)=>b.onclick=()=>{cur=cur===i?-1:i;const s=say[cur]||all;$('ht').textContent=s[0];$('hp').textContent=s[1];$('hb').textContent=s[2];$('hb').setAttribute('href',s[3]);
 pb.forEach((x,j)=>x.setAttribute('aria-pressed',j===cur));document.querySelector('.desk').classList.toggle('on',cur>=0);ob.forEach((o,j)=>o.classList.toggle('hit',j===spot[cur]))});
-// chat game: name, message, right answer, my reason
-const msgs=[['Tobi','Hi everyone, first day here. Where do I start?','Keep','New members decide quickly if they belong. I would say hello and point them to the welcome guide.'],
-['Prize Bot','You won a free phone! Send me your password to claim it.','Remove','It is a scam. I would remove it straight away, ban the account and warn members.'],
-['Ada','Honestly, I liked the old version more. This update is worse.','Keep','Criticism is not abuse. I would ask what changed for them and pass it on to the team.'],
-['Kay','Only an idiot would ask that question.','Warn','Disagree with ideas, not people. I would warn them privately first, and act if it happens again.'],
-['Sam','Join my server! Join my server! Join my server!','Warn','A first offence gets a warning and a reminder of the promo rules. If it continues, it is removed.']];
-let st={g:[],p:false,n:[],w:'',t:''};
-const chat=$('chat');
-function game(){const g=st.g,i=st.p?g.length-1:g.length,q=msgs[i],ok=g.filter((x,j)=>x===msgs[j][2]).length;
-$('score').textContent=ok+'/5';$('sline').textContent=g.length?'calls that match mine so far':'Your score will show here';if(g.length===5)$('sline').textContent='calls that match mine';
-let o='<header><span>Community chat</span><span>'+(q?'Message '+(i+1)+' of 5':'Finished')+'</span></header><div class="pin"><b>Pinned rules</b><br>Be kind. No scams. Ask before you promote anything.</div>'+msgs.slice(0,i).map((x,j)=>`<div class="old"><span>${x[0]}</span><b>${g[j]===x[2]?'Same call: '+x[2]:'You: '+g[j]+', me: '+x[2]}</b></div>`).join('');
-if(!q)o+=`<div class="why" style="margin-top:auto"><b>${ok===5?'Perfect score. We should talk.':ok>2?'Good instincts.':'It is harder than it looks.'}</b><p>The hard part is being fair on a busy day, every day. That is the part I can take off your hands.</p></div><div class="acts"><button data-a="again">Play again</button><button data-a="hire">Get a moderator</button></div>`;
-else{o+=`<div class="msg"><i aria-hidden="true">${q[0][0]}</i><div><b>${q[0]}</b>${q[1]}</div></div>`;
-o+=st.p?`<div class="why"><b>${g[i]===q[2]?'Same call.':'I would choose: '+q[2]+'.'}</b><p>${q[3]}</p></div><div class="acts"><button data-a="next">${i<4?'Next message':'See result'}</button></div>`:'<div class="acts">'+['Keep','Warn','Remove'].map(x=>`<button data-a="${x}">${x}</button>`).join('')+'</div>'}
-chat.innerHTML=o}
-chat.onclick=e=>{const a=e.target.dataset?.a;if(!a)return;
-if(a==='hire'){if(!st.n.includes(1))st.n.push(1);form();$('contact').scrollIntoView();return}
-if(a==='again'){st.g=[];st.p=false}else if(a==='next')st.p=false;else{st.g.push(a);st.p=true}
-game();chat.querySelector('button').focus({preventScroll:true})};
+let st={n:[],w:'',t:''};
 // message builder
 const nb=[...$('need').children],nm=['content','community moderation','a website'];
 function form(){st.n.sort();nb.forEach((b,i)=>b.setAttribute('aria-pressed',st.n.includes(i)));
@@ -221,7 +189,7 @@ $('out').textContent=t;$('mail').href='mailto:opeyemiabimbola23@gmail.com?subjec
 nb.forEach((b,i)=>b.onclick=()=>{st.n=st.n.includes(i)?st.n.filter(x=>x!==i):[...st.n,i];form()});
 $('who').oninput=e=>{st.w=e.target.value;form()};$('when').onchange=e=>{st.t=e.target.value;form()};
 $('make').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText($('out').textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('out'));$('copy').textContent='Selected, now copy it'}};
-const start=d=>{if(d&&Array.isArray(d.g))st=d;$('who').value=st.w;$('when').value=st.t;game();form()};
+const start=d=>{if(d&&Array.isArray(d.n))st=d;$('who').value=st.w;$('when').value=st.t;form()};
 start();window.claude?.hot?.snapshot?.(()=>st);window.claude?.hot?.ready?.(start);
 // moving strip
 const tk=['Threads','Discord','Landing pages','Storytelling','Telegram','Community platforms','Short videos','Support','Website design','Articles'].map(x=>`<span>${x}</span><span>●</span>`).join('');
@@ -230,7 +198,7 @@ $('tick').innerHTML=tk.repeat(4);
 const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(!calm&&'IntersectionObserver'in window){
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('see');io.unobserve(e.target)}}),{rootMargin:'0px 0px -7% 0px'});
-document.querySelectorAll('.about img,.about h2,.about p,.about dl>div,.skills h2,.role h3,.role p,.role li,.game .in>div,.work .top,.feat,article,.quote h2,blockquote,figcaption,.contact .in>*').forEach(e=>{
+document.querySelectorAll('.about img,.about h2,.about p,.about dl>div,.skills h2,.role h3,.role p,.role li,.work .top,.feat,article,.quote h2,blockquote,figcaption,.contact .in>*').forEach(e=>{
 if(e.getBoundingClientRect().top<innerHeight)return;e.style.setProperty('--d',e.matches('li,article,dl>div')?[...e.parentNode.children].indexOf(e):0);e.classList.add('rv');io.observe(e)})}
 const bar=()=>$('bar').style.transform=`scaleX(${Math.min(1,scrollY/Math.max(1,root.scrollHeight-innerHeight))})`;
 addEventListener('scroll',bar,{passive:true});addEventListener('resize',bar);bar();
